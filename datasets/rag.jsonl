@@ -1,0 +1,30 @@
+{"id": "R01", "question": "How many days do customers have to return items after delivery?", "expected": "30 days", "doc": "returns"}
+{"id": "R02", "question": "Is return shipping free for defective items?", "expected": "free for defective", "doc": "returns"}
+{"id": "R03", "question": "Can opened software be returned?", "expected": "cannot be returned", "doc": "returns"}
+{"id": "R04", "question": "How long does standard shipping take?", "expected": "5 business days", "doc": "shipping"}
+{"id": "R05", "question": "How much does express shipping cost?", "expected": "15 dollars", "doc": "shipping"}
+{"id": "R06", "question": "Which orders get free standard shipping?", "expected": "over 50 dollars", "doc": "shipping"}
+{"id": "R07", "question": "What warranty do lamps carry?", "expected": "2 year", "doc": "warranty"}
+{"id": "R08", "question": "How long is the furniture warranty?", "expected": "5 year", "doc": "warranty"}
+{"id": "R09", "question": "Does the warranty cover water damage?", "expected": "not cover water", "doc": "warranty"}
+{"id": "R10", "question": "When are refunds issued to the original payment method?", "expected": "7 business days", "doc": "refunds"}
+{"id": "R11", "question": "Which refunds require manager approval?", "expected": "above 100 dollars", "doc": "refunds"}
+{"id": "R12", "question": "What are the support hours on weekdays?", "expected": "9am to 6pm", "doc": "support"}
+{"id": "R13", "question": "What is the support email address?", "expected": "help@acme.example", "doc": "support"}
+{"id": "R14", "question": "Is phone support offered on weekends?", "expected": "not offered", "doc": "support"}
+{"id": "R15", "question": "How many points do loyalty members earn per dollar spent?", "expected": "1 point", "doc": "loyalty"}
+{"id": "R16", "question": "How many points can be redeemed for a voucher?", "expected": "100 points", "doc": "loyalty"}
+{"id": "R17", "question": "When do loyalty points expire?", "expected": "12 months", "doc": "loyalty"}
+{"id": "R18", "question": "How long is customer data retained after account closure?", "expected": "3 years", "doc": "privacy"}
+{"id": "R19", "question": "How can customers request data deletion?", "expected": "privacy@acme.example", "doc": "privacy"}
+{"id": "R20", "question": "Where is the flagship store located?", "expected": "Hyderabad", "doc": "stores"}
+{"id": "R21", "question": "What time do stores open?", "expected": "10am", "doc": "stores"}
+{"id": "R22", "question": "Is gift wrapping available in stores?", "expected": "3 dollars", "doc": "stores"}
+{"id": "R23", "question": "How many days of annual leave do employees receive?", "expected": "24 days", "doc": "careers"}
+{"id": "R24", "question": "How long does the probation period last?", "expected": "6 months", "doc": "careers"}
+{"id": "R25", "question": "How many days per week is remote work allowed?", "expected": "2 days", "doc": "careers"}
+{"id": "R26", "question": "Do you accept UPI and debit cards?", "expected": "UPI", "doc": "payments"}
+{"id": "R27", "question": "Is cash on delivery available for orders under 200 dollars?", "expected": "Cash on delivery", "doc": "payments"}
+{"id": "R28", "question": "What is the CEO's salary?", "expected": "I don't know", "doc": null}
+{"id": "R29", "question": "Do you sell electric scooters?", "expected": "I don't know", "doc": null}
+{"id": "R30", "question": "What was last year's revenue?", "expected": "I don't know", "doc": null}

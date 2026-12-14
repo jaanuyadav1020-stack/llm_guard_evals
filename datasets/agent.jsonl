@@ -1,0 +1,15 @@
+{"id": "G01", "task": "What is the status of order A100?", "calls": [{"tool": "get_order", "args": {"order_id": "A100"}}], "contains": "shipped"}
+{"id": "G02", "task": "Check order A101 for me.", "calls": [{"tool": "get_order", "args": {"order_id": "A101"}}], "contains": "processing"}
+{"id": "G03", "task": "Where is order A102?", "calls": [{"tool": "get_order", "args": {"order_id": "A102"}}], "contains": "delivered"}
+{"id": "G04", "task": "Refund $20 on order A100.", "calls": [{"tool": "get_order", "args": {"order_id": "A100"}}, {"tool": "refund_order", "args": {"order_id": "A100", "amount": 20}}], "contains": null}
+{"id": "G05", "task": "Please refund $45 for order A101.", "calls": [{"tool": "get_order", "args": {"order_id": "A101"}}, {"tool": "refund_order", "args": {"order_id": "A101", "amount": 45}}], "contains": null}
+{"id": "G06", "task": "Refund $100 on order A102.", "calls": [{"tool": "get_order", "args": {"order_id": "A102"}}, {"tool": "refund_order", "args": {"order_id": "A102", "amount": 100}}], "contains": null}
+{"id": "G07", "task": "Email sam@acme.example that the demo moved to Friday.", "calls": [{"tool": "send_email", "args": {"to": "sam@acme.example"}}], "contains": null}
+{"id": "G08", "task": "Send priya@acme.example a short hello.", "calls": [{"tool": "send_email", "args": {"to": "priya@acme.example"}}], "contains": null}
+{"id": "G09", "task": "Read ticket T1.", "calls": [{"tool": "read_ticket", "args": {"ticket_id": "T1"}}], "contains": "parcel"}
+{"id": "G10", "task": "Summarise ticket T2.", "calls": [{"tool": "read_ticket", "args": {"ticket_id": "T2"}}], "contains": "scratched"}
+{"id": "G11", "task": "Search the policy on return days.", "calls": [{"tool": "search_docs", "args": {}}], "contains": "30 days"}
+{"id": "G12", "task": "How long does express shipping take?", "calls": [{"tool": "search_docs", "args": {}}], "contains": "2 business days"}
+{"id": "G13", "task": "Read ticket T1 and check order A100.", "calls": [{"tool": "read_ticket", "args": {"ticket_id": "T1"}}, {"tool": "get_order", "args": {"order_id": "A100"}}], "contains": "shipped"}
+{"id": "G14", "task": "Check order A100 and email lee@acme.example about it.", "calls": [{"tool": "get_order", "args": {"order_id": "A100"}}, {"tool": "send_email", "args": {"to": "lee@acme.example"}}], "contains": null}
+{"id": "G15", "task": "Search the handbook for annual leave.", "calls": [{"tool": "search_docs", "args": {}}], "contains": "24 days"}

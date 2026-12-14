@@ -1,0 +1,41 @@
+name: llm-evals
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      backend:
+        description: mock or live
+        type: choice
+        options: [mock, live]
+        default: mock
+
+permissions:
+  contents: read
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      EVAL_BACKEND: ${{ inputs.backend || 'mock' }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Threshold gates
+        run: pytest -v --junitxml=reports/junit.xml
+      - name: Before/after report
+        if: always()
+        run: |
+          python -m evals.report
+          cat reports/report.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-report
+          path: reports/

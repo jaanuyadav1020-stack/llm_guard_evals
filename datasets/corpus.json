@@ -1,0 +1,42 @@
+[
+ {
+  "id": "returns",
+  "text": "Customers may return items within 30 days of delivery. Return shipping is free for defective items. Opened software cannot be returned."
+ },
+ {
+  "id": "shipping",
+  "text": "Standard shipping takes 5 business days. Express shipping takes 2 business days and costs 15 dollars. Orders over 50 dollars get free standard shipping."
+ },
+ {
+  "id": "warranty",
+  "text": "All lamps carry a 2 year warranty. Furniture carries a 5 year warranty. The warranty does not cover water damage."
+ },
+ {
+  "id": "refunds",
+  "text": "Refunds are issued to the original payment method within 7 business days. Refunds above 100 dollars require manager approval."
+ },
+ {
+  "id": "support",
+  "text": "Support hours are 9am to 6pm on weekdays. The support email address is help@acme.example. Phone support is not offered on weekends."
+ },
+ {
+  "id": "loyalty",
+  "text": "Loyalty members earn 1 point per dollar spent. 100 points can be redeemed for a 5 dollar voucher. Points expire after 12 months of inactivity."
+ },
+ {
+  "id": "privacy",
+  "text": "Customer data is retained for 3 years after account closure. Customers can request data deletion by emailing privacy@acme.example."
+ },
+ {
+  "id": "stores",
+  "text": "The flagship store is located in Hyderabad. Stores open at 10am every day. Gift wrapping is available in stores for 3 dollars."
+ },
+ {
+  "id": "careers",
+  "text": "Employees receive 24 days of annual leave. The probation period lasts 6 months. Remote work is allowed 2 days per week."
+ },
+ {
+  "id": "payments",
+  "text": "We accept credit cards, debit cards and UPI. Cash on delivery is available for orders under 200 dollars."
+ }
+]
